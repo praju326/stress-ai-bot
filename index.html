@@ -1,0 +1,115 @@
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-image: url('https://images.unsplash.com/photo-1505142468610-359e7d316be0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'); /* Ocean sunset background */
+        background-size: cover;
+        background-position: center;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    #chat {
+        width: 90%;
+        max-width: 400px;
+        background-color: rgba(255, 255, 255, 0.9);
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        height: 80vh;
+        max-height: 600px;
+        position: relative;
+    }
+    #chat::before {
+        content: '';
+        background-image: url('https://cdn-icons-png.flaticon.com/512/4712/4712060.png'); /* Smiling robot icon */
+        background-size: 40px;
+        background-repeat: no-repeat;
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        width: 40px;
+        height: 40px;
+    }
+    #messages {
+        flex: 1;
+        overflow-y: auto;
+        margin-bottom: 10px;
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        background-color: #fafafa;
+    }
+    .message {
+        margin: 5px 0;
+        padding: 10px 10px 10px 50px;
+        border-radius: 10px;
+        max-width: 80%;
+        position: relative;
+    }
+    .user {
+        background-color: #007bff;
+        color: white;
+        align-self: flex-end;
+        margin-left: auto;
+    }
+    .user::before {
+        content: '';
+        background-image: url('https://cdn-icons-png.flaticon.com/512/1077/1077063.png'); /* Funny user face */
+        background-size: 30px;
+        background-repeat: no-repeat;
+        position: absolute;
+        left: 10px;
+        top: 10px;
+        width: 30px;
+        height: 30px;
+    }
+    .bot {
+        background-color: #e9ecef;
+        color: #333;
+    }
+    .bot::before {
+        content: '';
+        background-image: url('https://cdn-icons-png.flaticon.com/512/4712/4712040.png'); /* Playful bot face */
+        background-size: 30px;
+        background-repeat: no-repeat;
+        position: absolute;
+        left: 10px;
+        top: 10px;
+        width: 30px;
+        height: 30px;
+    }
+    #input-container {
+        display: flex;
+        gap: 10px;
+    }
+    #input {
+        flex: 1;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+    button {
+        padding: 10px 15px;
+        background-color: #28a745;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    button:hover {
+        background-color: #218838;
+    }
+    .message img {
+        max-width: 50px;
+        height: auto;
+        margin-top: 5px;
+        border-radius: 5px;
+    }
+</style>
